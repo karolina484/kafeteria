@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Kafeteria</string>
+    <string name="app_logo">Logo</string>
+    <string name="title_1">Poznaj najlepsze kawiarnie w Częstochowie</string>
+    <string name="title_2">Wybierz lokal i sprawdź menu</string>
+    <string name="drinks">Napoje</string>
+    <string name="snacks">Przekąski</string>
+    <string name="location">Lokalizacja</string>
+    <string name="drinks_prefix">"Napoje - "</string>
+    <string name="snacks_prefix">"Przekąski - "</string>
+    <string name="details">Szczegóły</string>
+    <string name="cafe_logo">Logo kawiarni</string>
+    <string name="cafe">Kawiarnia</string>
+    <string name="cafe_description">Opis kawiarni</string>
+    <string name="product_details">Szczegóły produktu</string>
+    <string name="drink_name">Nazwa napoju</string>
+    <string name="drink_photo">Zdjęcie napoju</string>
+    <string name="product_description">Opis produktu</string>
+    <string name="drink_details">Szczegółowy opis napoju</string>
+    <string name="price">12,00 zł</string>
+    <string name="cafe_location">Lokalizacja lokalu</string>
+    <string name="cafe_name">Nazwa lokalu</string>
+    <string name="address">Adres</string>
+    <string name="opening_hours">Godziny otwarcia</string>
+    <string name="location_icon">Ikona lokalizacji</string>
+    <string name="clock_icon">Ikona zegara</string>
+    <string name="snack_name">Nazwa przekąski</string>
+    <string name="snack_photo">Zdjęcie przekąski</string>
+    <string name="snack_details">Szczegółowy opis przekąski</string>
+    <string name="short_cafe_description">Krótki opis kawiarni</string>
+    <string name="go">Przejdź</string>
+    <string name="drink_icon">Ikona napoju</string>
+    <string name="short_drink_description">Krótki opis napoju</string>
+    <string name="snack_icon">Ikona przekąski</string>
+    <string name="short_snack_description">Krótki opis przekąski</string>
+</resources>
